@@ -1,0 +1,45 @@
+.green {
+    color:red;
+}
+.red {
+     color:red;
+}
+.italic {
+    font-style: italic;
+}
+.bold {
+    font-style: italic;
+}
+
+.orange {
+    color:orange;
+}
+.blue {
+    color:blue;
+}
+.yellom {
+    color:yellow;
+}
+
+
+.xxsmall {
+    font-size: 0.2rem;
+}
+.xsmall {
+    font-size: 0.75rem;
+}
+.sizesmall {
+    font-size: 6rem;
+}
+.medium {
+    font-size: 3rem;
+}
+.large {
+    font-size: 5rem;
+}
+.xlarge {
+    font-size: 4rem;
+}
+.xxlarge {
+    font-size: 10rem;
+}
